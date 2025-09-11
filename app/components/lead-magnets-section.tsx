@@ -137,8 +137,8 @@ link: '#contact'
                         : 'bg-gray-900 hover:bg-gray-800'
                     }`}
                   >
-<Link href={magnet.link} target="_blank" rel="noopener noreferrer">
-                      <Download className="mr-2 h-4 w-4" />
+<a href={magnet.link} target="_blank" rel="noopener noreferrer">                 
+  <Download className="mr-2 h-4 w-4" />
                       {magnet.cta}
                     </a>                  </Button>
                 </CardContent>
