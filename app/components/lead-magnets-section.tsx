@@ -24,15 +24,17 @@ export default function LeadMagnetsSection() {
       format: 'PDF Guide',
       benefit: 'Complete roadmap with templates and checklists',
       cta: 'Download Free',
-      featured: false
-    },
+      featured: false,
+    featured: false,
+link: '#contact'
+},    },
     {
       title: '7-Day Email Course',
       description: 'From Survival to Thriving',
       icon: Mail,
       format: 'Email Series',
       benefit: 'Daily insights and actionable strategies',
-      cta: 'Start Course',
+      link: '#contact'      cta: 'Start Course',
       featured: false
     }
   ]
