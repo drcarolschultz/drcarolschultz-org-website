@@ -140,8 +140,7 @@ link: '#contact'
 <Link href={magnet.link} target="_blank" rel="noopener noreferrer">
                       <Download className="mr-2 h-4 w-4" />
                       {magnet.cta}
-                    </Link>
-                  </Button>
+                    </a>                  </Button>
                 </CardContent>
               </Card>
             )
