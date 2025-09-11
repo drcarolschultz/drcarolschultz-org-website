@@ -128,22 +128,23 @@ link: '#contact'
                   <p className="text-sm text-gray-600 mb-6">
                     <strong>What you'll get:</strong> {magnet.benefit}
                   </p>
-                  
-                  <Button 
-                    asChild
-                    className={`w-full ${
-                      magnet.featured 
-                        ? 'bg-primary hover:bg-primary/90' 
-                        : 'bg-gray-900 hover:bg-gray-800'
-                    }`}
-                  >
-<a href={magnet.link} target="_blank" rel="noopener noreferrer">                 
-  <Download className="mr-2 h-4 w-4" />
-                      {magnet.cta}
-                    </a>                  </Button>
-                </CardContent>
-              </Card>
-            )
+                  <CardContent className="text-center">
+  <p className="text-sm text-gray-600 mb-6">
+    <strong>What you'll get:</strong> {magnet.benefit}
+  </p>
+
+  <a
+    href={magnet.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className={`inline-flex w-full items-center justify-center rounded-md text-sm font-medium h-10 px-4 py-2 ${
+      magnet.featured ? 'bg-primary hover:bg-primary/90 text-white' : 'bg-gray-900 hover:bg-gray-800 text-white'
+    }`}
+  >
+    <Download className="mr-2 h-4 w-4" />
+    {magnet.cta}
+  </a>
+</CardContent>            )
           })}
         </div>
 
