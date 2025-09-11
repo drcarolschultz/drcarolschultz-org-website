@@ -135,7 +135,7 @@ export default function LeadMagnetsSection() {
                         : 'bg-gray-900 hover:bg-gray-800'
                     }`}
                   >
-                    <Link href="#contact">
+                    <Link href={magnet.link}>                 
                       <Download className="mr-2 h-4 w-4" />
                       {magnet.cta}
                     </Link>
