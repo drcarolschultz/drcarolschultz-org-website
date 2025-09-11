@@ -17,7 +17,7 @@ export default function LeadMagnetsSection() {
       cta: 'Take Quiz',
   featured: true,
   link: 'https://youthflourishingquiz.abacusai.app/'
-},    {
+},    
       title: '15-Page Quickstart Guide',
       description: 'Launch a 90-Day Youth Pilot',
       icon: BookOpen,
