@@ -7,37 +7,38 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import Link from 'next/link'
 
 export default function LeadMagnetsSection() {
-  const leadMagnets = [
-    {
-      title: 'Youth Flourishing Quiz',
-      description: 'Discover your organization\'s readiness for implementing the Human Flourishing Model',
-      icon: CheckCircle,
-      format: 'Interactive Assessment',
-      benefit: 'Get personalized recommendations and next steps',
-      cta: 'Take Quiz',
- featured: true,
+const leadMagnets = [
+  {
+    title: 'Youth Flourishing Quiz',
+    description: "Discover your organization's readiness for implementing the Human Flourishing Model",
+    icon: CheckCircle,
+    format: 'Interactive Assessment',
+    benefit: 'Get personalized recommendations and next steps',
+    cta: 'Take Quiz',
+    featured: true,
     link: 'https://youthflourishingquiz.abacusai.app/',
+  },
+  {
     title: '15-Page Quickstart Guide',
-      description: 'Launch a 90-Day Youth Pilot',
-      icon: BookOpen,
-      format: 'PDF Guide',
-      benefit: 'Complete roadmap with templates and checklists',
-      cta: 'Download Free',
-      featured: false,
+    description: 'Launch a 90-Day Youth Pilot',
+    icon: BookOpen,
+    format: 'PDF Guide',
+    benefit: 'Complete roadmap with templates and checklists',
+    cta: 'Download Free',
     featured: false,
-link: '#contact'
-},    },
-    {
-      title: '7-Day Email Course',
-      description: 'From Survival to Thriving',
-      icon: Mail,
-      format: 'Email Series',
-      benefit: 'Daily insights and actionable strategies',
-      link: '#contact'      cta: 'Start Course',
-      featured: false
-    }
-  ]
-
+    link: '#contact',
+  },
+  {
+    title: '7-Day Email Course',
+    description: 'From Survival to Thriving',
+    icon: Mail,
+    format: 'Email Series',
+    benefit: 'Daily insights and actionable strategies',
+    link: '#contact',
+    cta: 'Start Course',
+    featured: false,
+  }
+];
   const upcomingWebinars = [
     {
       title: 'Designing a Faith-Integrated Youth Program That Works',
