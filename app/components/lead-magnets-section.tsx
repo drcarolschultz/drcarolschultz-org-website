@@ -57,7 +57,7 @@ const leadMagnets = [
       'Understanding trauma in youth contexts',
       'Creating physically and emotionally safe spaces',
       'Building resilience through faith',
-   {
+  {
     title: 'Measuring What Matters: Outcomes for Churches and Schools',
     duration: '60 minutes',
     description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
@@ -65,15 +65,11 @@ const leadMagnets = [
       'Key indicators of youth flourishing',
       'Simple data collection methods',
       'Reporting to stakeholders',
-      'Using data for continuous improvement',
-    ],
+      'Using data for continuous improvement'
+    ]
   }
 ];
- <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-    Get started with our comprehensive collection of free resources, assessments,
-    and training materials designed to jumpstart your youth development journey.
-  </p>
-</div>            and training materials designed to jumpstart your youth development journey.
+     </div>            and training materials designed to jumpstart your youth development journey.
           </p>
         </div>
 
