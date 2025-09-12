@@ -67,18 +67,18 @@ const leadMagnets = [
     topics: [
       'Key indicators of youth flourishing',
       'Simple data collection methods',
-      'Reporting to stakeholders',
-      'Using data for continuous improvement'
-    ]
-  }
+      }
 ];
-      ]        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Free Resources & Training
-          </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Get started with our comprehensive collection of free resources, assessments, 
-            and training materials designed to jumpstart your youth development journey.
+
+<div className="text-center mb-16">
+  <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+    Free Resources & Training
+  </h2>
+  <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+    Get started with our comprehensive collection of free resources, assessments,
+    and training materials designed to jumpstart your youth development journey.
+  </p>
+</div>            and training materials designed to jumpstart your youth development journey.
           </p>
         </div>
 
