@@ -47,35 +47,31 @@ const leadMagnets = [
       topics: [
         'The 9 core elements of human flourishing',
         'Faith integration strategies',
-        'Measuring program effectiveness',
-        'Common implementation pitfalls'
-      ]
-    },
-    {
-      title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
-      duration: '75 minutes',
-      description: 'Transform your approach to youth work with trauma-informed practices that create safety and healing.',
-      topics: [
-        'Understanding trauma in youth contexts',
-        'Creating physically and emotionally safe spaces',
-        'Building resilience through faith',
-        'Supporting families and communities'
-      ]
-    },
-    {
-      title: 'Measuring What Matters: Outcomes for Churches and Schools',
-      duration: '60 minutes',
-      description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
-      topics: [
-        'Key indicators of youth flourishing',
-        'Simple data collection methods',
-        'Reporting to stakeholders',
-        'Using data for continuous improvement'
-      ]
-    }
-  ]
-
-  return (
+[
+  {
+    title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
+    duration: '75 minutes',
+    description: 'Transform your approach to youth work with trauma-informed practices that create safety and healing.',
+    topics: [
+      'Understanding trauma in youth contexts',
+      'Creating physically and emotionally safe spaces',
+      'Building resilience through faith',
+      'Supporting families and communities'
+    ]
+  },  // <-- Added comma here
+  {
+    title: 'Measuring What Matters: Outcomes for Churches and Schools',
+    duration: '60 minutes',
+    description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
+    topics: [
+      'Key indicators of youth flourishing',
+      'Simple data collection methods',
+      'Reporting to stakeholders',
+      'Using data for continuous improvement'
+    ]
+  }
+]
+       return (
     <section id="resources" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
