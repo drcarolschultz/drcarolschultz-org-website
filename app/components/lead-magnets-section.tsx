@@ -37,18 +37,7 @@ const leadMagnets = [
     link: '#contact',
     cta: 'Start Course',
     featured: false,
-  }
-];
- const upcomingWebinars = [
-  {
-    title: 'Designing a Faith-Integrated Youth Program That Works',
-    duration: '60 minutes',
-    description: 'Learn the essential elements of creating sustainable, effective youth programs that integrate faith naturally.',
-    topics: [
-      'The 9 core elements of human flourishing',
-      'Faith integration strategies'
-   const leadMagnets = [
-  {
+   {
     title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
     duration: '75 minutes',
     description: 'Transform your approach to youth work with trauma-informed practices that create safety and healing.',
