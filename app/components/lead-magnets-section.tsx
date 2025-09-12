@@ -36,7 +36,6 @@ const leadMagnets = [
 const LeadMagnetsSection = () => {
   return (
     <div>
-      {/* Lead Magnets Section */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
         {leadMagnets.map((magnet, index) => (
           <div key={index} className="lead-magnet-card">
