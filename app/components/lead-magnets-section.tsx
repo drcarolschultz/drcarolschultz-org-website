@@ -47,7 +47,7 @@ const leadMagnets = [
       topics: [
         'The 9 core elements of human flourishing',
         'Faith integration strategies',
-[
+const upcomingWebinars = [
   {
     title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
     duration: '75 minutes',
@@ -58,7 +58,7 @@ const leadMagnets = [
       'Building resilience through faith',
       'Supporting families and communities'
     ]
-  },  // <-- comma here
+  },
   {
     title: 'Measuring What Matters: Outcomes for Churches and Schools',
     duration: '60 minutes',
@@ -70,7 +70,8 @@ const leadMagnets = [
       'Using data for continuous improvement'
     ]
   }
-]        <div className="text-center mb-16">
+];
+      ]        <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Free Resources & Training
           </h2>
