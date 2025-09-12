@@ -40,14 +40,6 @@ const leadMagnets = [
   }
 ];
   const upcomingWebinars = [
-    {
-      title: 'Designing a Faith-Integrated Youth Program That Works',
-      duration: '60 minutes',
-      description: 'Learn the essential elements of creating sustainable, effective youth programs that integrate faith naturally.',
-      topics: [
-        'The 9 core elements of human flourishing',
-        'Faith integration strategies',
-const upcomingWebinars = [
   {
     title: 'Designing a Faith-Integrated Youth Program That Works',
     duration: '60 minutes',
@@ -72,6 +64,15 @@ const upcomingWebinars = [
     title: 'Measuring What Matters: Outcomes for Churches and Schools',
     duration: '60 minutes',
     description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
+    topics: [
+      'Key indicators of youth flourishing',
+      'Simple data collection methods',
+      'Reporting to stakeholders',
+      'Using data for continuous improvement'
+    ]
+  }
+];
+ description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
     topics: [
       'Key indicators of youth flourishing',
       'Simple data collection methods',
