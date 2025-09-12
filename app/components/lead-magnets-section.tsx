@@ -1,11 +1,9 @@
 import React from 'react';
-import { Mail } from 'some-icon-library'; // Adjust import as needed
 
 const leadMagnets = [
   {
     title: '7-Day Email Course',
     description: 'From Survival to Thriving',
-    icon: Mail,
     format: 'Email Series',
     benefit: 'Daily insights and actionable strategies',
     link: '#contact',
@@ -43,10 +41,8 @@ const LeadMagnetsSection = () => {
       {/* Lead Magnets */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
         {leadMagnets.map((magnet, index) => {
-          const IconComponent = magnet.icon;
           return (
             <div key={index} className="lead-magnet-card">
-              {IconComponent && <IconComponent />}
               <h3>{magnet.title}</h3>
               {magnet.duration && <p>Duration: {magnet.duration}</p>}
               <p>{magnet.description}</p>
