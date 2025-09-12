@@ -36,31 +36,27 @@ const leadMagnets = [
 const LeadMagnetsSection = () => {
   return (
     <div>
-      {/* Your other content here */}
-
-      {/* Lead Magnets */}
+      {/* Lead Magnets Section */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-        {leadMagnets.map((magnet, index) => {
-          return (
-            <div key={index} className="lead-magnet-card">
-              <h3>{magnet.title}</h3>
-              {magnet.duration && <p>Duration: {magnet.duration}</p>}
-              <p>{magnet.description}</p>
-              {magnet.topics && (
-                <ul>
-                  {magnet.topics.map((topic, i) => (
-                    <li key={i}>{topic}</li>
-                  ))}
-                </ul>
-              )}
-              {magnet.cta && (
-                <a href={magnet.link || '#'} className="cta-button">
-                  {magnet.cta}
-                </a>
-              )}
-            </div>
-          );
-        })}
+        {leadMagnets.map((magnet, index) => (
+          <div key={index} className="lead-magnet-card">
+            <h3>{magnet.title}</h3>
+            {magnet.duration && <p>Duration: {magnet.duration}</p>}
+            <p>{magnet.description}</p>
+            {magnet.topics && (
+              <ul>
+                {magnet.topics.map((topic, i) => (
+                  <li key={i}>{topic}</li>
+                ))}
+              </ul>
+            )}
+            {magnet.cta && (
+              <a href={magnet.link || '#'} className="cta-button">
+                {magnet.cta}
+              </a>
+            )}
+          </div>
+        ))}
       </div>
     </div>
   );
