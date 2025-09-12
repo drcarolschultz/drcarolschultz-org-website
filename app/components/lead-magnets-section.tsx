@@ -49,6 +49,15 @@ const leadMagnets = [
         'Faith integration strategies',
 const upcomingWebinars = [
   {
+    title: 'Designing a Faith-Integrated Youth Program That Works',
+    duration: '60 minutes',
+    description: 'Learn the essential elements of creating sustainable, effective youth programs that integrate faith naturally.',
+    topics: [
+      'The 9 core elements of human flourishing',
+      'Faith integration strategies'
+    ]
+  },
+  {
     title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
     duration: '75 minutes',
     description: 'Transform your approach to youth work with trauma-informed practices that create safety and healing.',
@@ -70,6 +79,8 @@ const upcomingWebinars = [
       'Using data for continuous improvement'
     ]
   }
+];
+       }
 ];
       ]        <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
