@@ -27,7 +27,6 @@ const leadMagnets = [
     cta: 'Download Free',
     featured: false,
     link: '#contact',
-  },
   {
     title: '7-Day Email Course',
     description: 'From Survival to Thriving',
@@ -37,7 +36,8 @@ const leadMagnets = [
     link: '#contact',
     cta: 'Start Course',
     featured: false,
-   {
+  },
+  {
     title: 'Trauma-Informed Youth Ministry: 5 Critical Shifts',
     duration: '75 minutes',
     description: 'Transform your approach to youth work with trauma-informed practices that create safety and healing.',
@@ -59,11 +59,19 @@ const leadMagnets = [
     ],
   },
 ];
- </p>
-        </div>
 
-        {/* Lead Magnets */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+</div>
+
+{/* Lead Magnets */}
+<div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+  {leadMagnets.map((magnet, index) => {
+    const IconComponent = magnet.icon;
+    return (
+      // Your JSX for each lead magnet here
+    );
+  })}
+</div>
+ <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
           {leadMagnets.map((magnet, index) => {
             const IconComponent = magnet.icon
             return (
