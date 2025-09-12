@@ -39,7 +39,7 @@ const leadMagnets = [
     featured: false,
   }
 ];
-  const upcomingWebinars = [
+ const upcomingWebinars = [
   {
     title: 'Designing a Faith-Integrated Youth Program That Works',
     duration: '60 minutes',
@@ -72,17 +72,7 @@ const leadMagnets = [
     ]
   }
 ];
- description: 'Discover practical frameworks for measuring impact and demonstrating the value of your youth programs.',
-    topics: [
-      'Key indicators of youth flourishing',
-      'Simple data collection methods',
-      'Reporting to stakeholders',
-      'Using data for continuous improvement'
-    ]
-  }
-];
-       }
-];
+ ];
       ]        <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Free Resources & Training
